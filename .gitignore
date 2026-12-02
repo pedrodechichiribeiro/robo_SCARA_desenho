@@ -1,0 +1,21 @@
+# MATLAB e Simulink
+*.asv
+*.m~
+*.autosave
+*.slxc
+slprj/
+*_grt_rtw/
+*_ert_rtw/
+codegen/
+
+# Saídas de compilação ROS 2 (colcon)
+build/
+install/
+log/
+
+# PlatformIO
+.pio/
+
+# Windows
+Thumbs.db
+Desktop.ini

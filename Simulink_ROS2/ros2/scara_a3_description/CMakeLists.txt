@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.8)
+project(scara_a3_description)
+find_package(ament_cmake REQUIRED)
+install(DIRECTORY urdf meshes launch rviz paths DESTINATION share/${PROJECT_NAME})
+install(PROGRAMS scripts/draw_demo scripts/ink_trace DESTINATION lib/${PROJECT_NAME})
+ament_package()

@@ -1,0 +1,45 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+Visualization Manager:
+  Class: ""
+  Global Options:
+    Background Color: 43; 49; 56
+    Fixed Frame: base_link
+    Frame Rate: 30
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Name: Bancada
+      Enabled: true
+      Cell Size: 0.05
+      Plane Cell Count: 22
+      Plane: XY
+      Alpha: 0.22
+      Offset: {X: 0, Y: 0, Z: -0.002}
+    - Class: rviz_default_plugins/RobotModel
+      Name: SCARA A3
+      Enabled: true
+      Visual Enabled: true
+      Description Source: Topic
+      Description Topic:
+        Value: /robot_description
+        Durability Policy: Transient Local
+        Reliability Policy: Reliable
+        History Policy: Keep Last
+        Depth: 1
+    - Class: rviz_default_plugins/Marker
+      Name: Tinta
+      Enabled: true
+      Marker Topic:
+        Value: /scara_sim/ink
+        Durability Policy: Transient Local
+        Reliability Policy: Reliable
+        History Policy: Keep Last
+        Depth: 1
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 1.05
+      Focal Point: {X: 0.08, Y: -0.17, Z: 0.07}
+      Pitch: 0.66
+      Yaw: 4.1

@@ -1,0 +1,193 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="scara_a3">
+  <link name="base_link">
+    <visual name="base_link_shell">
+      <geometry>
+        <mesh filename="package://scara_a3_description/meshes/base_link_shell.stl" />
+      </geometry>
+      <material name="base_link_shell_color">
+        <color rgba="0.23 0.35 0.46 1" />
+      </material>
+    </visual>
+    <visual name="base_link_hub">
+      <geometry>
+        <mesh filename="package://scara_a3_description/meshes/base_link_hub.stl" />
+      </geometry>
+      <material name="base_link_hub_color">
+        <color rgba="0.49 0.4 0.33 1" />
+      </material>
+    </visual>
+    <visual name="base_link_metal">
+      <geometry>
+        <mesh filename="package://scara_a3_description/meshes/base_link_metal.stl" />
+      </geometry>
+      <material name="base_link_metal_color">
+        <color rgba="0.64 0.7 0.75 1" />
+      </material>
+    </visual>
+    <visual name="base_link_belt">
+      <geometry>
+        <mesh filename="package://scara_a3_description/meshes/base_link_belt.stl" />
+      </geometry>
+      <material name="base_link_belt_color">
+        <color rgba="0.14 0.15 0.16 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="arm">
+    <visual name="arm_arm">
+      <geometry>
+        <mesh filename="package://scara_a3_description/meshes/arm_arm.stl" />
+      </geometry>
+      <material name="arm_arm_color">
+        <color rgba="0.82 0.42 0.19 1" />
+      </material>
+    </visual>
+    <visual name="arm_metal">
+      <geometry>
+        <mesh filename="package://scara_a3_description/meshes/arm_metal.stl" />
+      </geometry>
+      <material name="arm_metal_color">
+        <color rgba="0.64 0.7 0.75 1" />
+      </material>
+    </visual>
+    <visual name="arm_belt">
+      <geometry>
+        <mesh filename="package://scara_a3_description/meshes/arm_belt.stl" />
+      </geometry>
+      <material name="arm_belt_color">
+        <color rgba="0.14 0.15 0.16 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="forearm">
+    <visual name="forearm_fore">
+      <geometry>
+        <mesh filename="package://scara_a3_description/meshes/forearm_fore.stl" />
+      </geometry>
+      <material name="forearm_fore_color">
+        <color rgba="0.93 0.62 0.24 1" />
+      </material>
+    </visual>
+    <visual name="forearm_hub">
+      <geometry>
+        <mesh filename="package://scara_a3_description/meshes/forearm_hub.stl" />
+      </geometry>
+      <material name="forearm_hub_color">
+        <color rgba="0.49 0.4 0.33 1" />
+      </material>
+    </visual>
+    <visual name="forearm_metal">
+      <geometry>
+        <mesh filename="package://scara_a3_description/meshes/forearm_metal.stl" />
+      </geometry>
+      <material name="forearm_metal_color">
+        <color rgba="0.64 0.7 0.75 1" />
+      </material>
+    </visual>
+    <visual name="forearm_guide">
+      <geometry>
+        <mesh filename="package://scara_a3_description/meshes/forearm_guide.stl" />
+      </geometry>
+      <material name="forearm_guide_color">
+        <color rgba="0.28 0.35 0.41 1" />
+      </material>
+    </visual>
+    <visual name="forearm_servo">
+      <geometry>
+        <mesh filename="package://scara_a3_description/meshes/forearm_servo.stl" />
+      </geometry>
+      <material name="forearm_servo_color">
+        <color rgba="0.12 0.28 0.54 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="carriage">
+    <visual name="carriage_slider">
+      <geometry>
+        <mesh filename="package://scara_a3_description/meshes/carriage_slider.stl" />
+      </geometry>
+      <material name="carriage_slider_color">
+        <color rgba="0.15 0.58 0.49 1" />
+      </material>
+    </visual>
+    <visual name="carriage_metal">
+      <geometry>
+        <mesh filename="package://scara_a3_description/meshes/carriage_metal.stl" />
+      </geometry>
+      <material name="carriage_metal_color">
+        <color rgba="0.64 0.7 0.75 1" />
+      </material>
+    </visual>
+    <visual name="carriage_pen">
+      <geometry>
+        <mesh filename="package://scara_a3_description/meshes/carriage_pen.stl" />
+      </geometry>
+      <material name="carriage_pen_color">
+        <color rgba="0.15 0.26 0.69 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="horn">
+    <visual name="horn_horn">
+      <geometry>
+        <mesh filename="package://scara_a3_description/meshes/horn_horn.stl" />
+      </geometry>
+      <material name="horn_horn_color">
+        <color rgba="0.86 0.85 0.75 1" />
+      </material>
+    </visual>
+    <visual name="horn_lever">
+      <geometry>
+        <mesh filename="package://scara_a3_description/meshes/horn_lever.stl" />
+      </geometry>
+      <material name="horn_lever_color">
+        <color rgba="0.88 0.32 0.12 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="paper">
+    <visual>
+      <origin xyz="0.210 0.1485 -0.0005" />
+      <geometry>
+        <box size=".420 .297 .001" />
+      </geometry>
+      <material name="paper_white">
+        <color rgba=".94 .94 .92 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="sheet_mount" type="fixed">
+    <parent link="base_link" />
+    <child link="paper" />
+    <origin xyz="0.1251711533 -0.4758751752 0" rpy="0 0 0.698131700798" />
+  </joint>
+  <joint name="j1" type="revolute">
+    <parent link="base_link" />
+    <child link="arm" />
+    <origin xyz="0 0 0.13108" rpy="0 0 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-3.141592653589793" upper="3.141592653589793" effort="0" velocity="0.7" />
+  </joint>
+  <joint name="j2" type="revolute">
+    <parent link="arm" />
+    <child link="forearm" />
+    <origin xyz="0.245 0 0.0005" rpy="0 0 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="0" upper="3.141592653589793" effort="0" velocity="0.7" />
+  </joint>
+  <joint name="pen_slide" type="prismatic">
+    <parent link="forearm" />
+    <child link="carriage" />
+    <origin xyz="0.25 0 -0.13158" rpy="0 0 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="0" upper="0.005" effort="0" velocity="0.35" />
+  </joint>
+  <joint name="horn_lift" type="revolute">
+    <parent link="forearm" />
+    <child link="horn" />
+    <origin xyz="0.2196 0.01636 0.0203" rpy="0 0 0" />
+    <axis xyz="0 -1 0" />
+    <limit lower="0" upper="0.28359667392761273" effort="0" velocity="1.8" />
+  </joint>
+</robot>
