@@ -1,0 +1,491 @@
+{
+  "step_montagem": "Montagem_Coplanar_150.step",
+  "step_montagem_sha256": "77233455e0e4492da1f1a6dba9515b5dd1a8aa74a01988cb69461ea96e629584",
+  "step_braco": "Braco_PETG_J1_J2_150_Sem_Aba.step",
+  "step_braco_sha256": "157cc3f077c6452478c7fab2b083f59eb85f42d1f25be2c38f94bcb4a5ca321f",
+  "volume_removido_mm3": 3990.4376078206697,
+  "grupos_de_malha": 18,
+  "triangulos": 240829,
+  "componentes": [
+    {
+      "componente": "01_Base_inferior_mais6",
+      "corpo": "base_link",
+      "grupo": "shell"
+    },
+    {
+      "componente": "02_Base_superior_impressa",
+      "corpo": "base_link",
+      "grupo": "shell"
+    },
+    {
+      "componente": "03_Tampa_motor",
+      "corpo": "base_link",
+      "grupo": "shell"
+    },
+    {
+      "componente": "11_Ombro_GT2",
+      "corpo": "base_link",
+      "grupo": "hub"
+    },
+    {
+      "componente": "22_Colar_J2",
+      "corpo": "forearm",
+      "grupo": "hub"
+    },
+    {
+      "componente": "Motor_base_1",
+      "corpo": "base_link",
+      "grupo": "metal"
+    },
+    {
+      "componente": "Motor_base_2",
+      "corpo": "base_link",
+      "grupo": "metal"
+    },
+    {
+      "componente": "GT2_20_motor_2",
+      "corpo": "base_link",
+      "grupo": "metal"
+    },
+    {
+      "componente": "GT2_20_motor_1",
+      "corpo": "base_link",
+      "grupo": "metal"
+    },
+    {
+      "componente": "GT2_60_J1",
+      "corpo": "arm",
+      "grupo": "metal"
+    },
+    {
+      "componente": "608_J1_base_1_envelope",
+      "corpo": "base_link",
+      "grupo": "metal"
+    },
+    {
+      "componente": "608_J1_base_2_envelope",
+      "corpo": "base_link",
+      "grupo": "metal"
+    },
+    {
+      "componente": "608_ombro_1_envelope",
+      "corpo": "base_link",
+      "grupo": "metal"
+    },
+    {
+      "componente": "608_ombro_2_envelope",
+      "corpo": "base_link",
+      "grupo": "metal"
+    },
+    {
+      "componente": "Eixo_J1_150_acima_base_106p5",
+      "corpo": "arm",
+      "grupo": "metal"
+    },
+    {
+      "componente": "Correia_motor_Alta_envelope",
+      "corpo": "base_link",
+      "grupo": "belt"
+    },
+    {
+      "componente": "Correia_motor_Baixa_envelope",
+      "corpo": "base_link",
+      "grupo": "belt"
+    },
+    {
+      "componente": "GT2_60_J2",
+      "corpo": "forearm",
+      "grupo": "metal"
+    },
+    {
+      "componente": "608_J2_1_envelope",
+      "corpo": "arm",
+      "grupo": "metal"
+    },
+    {
+      "componente": "Correia_610_envelope",
+      "corpo": "arm",
+      "grupo": "belt"
+    },
+    {
+      "componente": "608_superior_J2",
+      "corpo": "arm",
+      "grupo": "metal"
+    },
+    {
+      "componente": "Eixo_J2_150mm",
+      "corpo": "forearm",
+      "grupo": "metal"
+    },
+    {
+      "componente": "M3x16_J2",
+      "corpo": "forearm",
+      "grupo": "metal"
+    },
+    {
+      "componente": "Porca_M3_J2",
+      "corpo": "forearm",
+      "grupo": "metal"
+    },
+    {
+      "componente": "M3x16_colar",
+      "corpo": "forearm",
+      "grupo": "metal"
+    },
+    {
+      "componente": "Porca_M3_colar",
+      "corpo": "forearm",
+      "grupo": "metal"
+    },
+    {
+      "componente": "M3x16_casco_1",
+      "corpo": "base_link",
+      "grupo": "metal"
+    },
+    {
+      "componente": "Arruela_casco_1",
+      "corpo": "base_link",
+      "grupo": "metal"
+    },
+    {
+      "componente": "Porca_casco_1",
+      "corpo": "base_link",
+      "grupo": "metal"
+    },
+    {
+      "componente": "M3x16_casco_2",
+      "corpo": "base_link",
+      "grupo": "metal"
+    },
+    {
+      "componente": "Arruela_casco_2",
+      "corpo": "base_link",
+      "grupo": "metal"
+    },
+    {
+      "componente": "Porca_casco_2",
+      "corpo": "base_link",
+      "grupo": "metal"
+    },
+    {
+      "componente": "M3x16_casco_3",
+      "corpo": "base_link",
+      "grupo": "metal"
+    },
+    {
+      "componente": "Arruela_casco_3",
+      "corpo": "base_link",
+      "grupo": "metal"
+    },
+    {
+      "componente": "Porca_casco_3",
+      "corpo": "base_link",
+      "grupo": "metal"
+    },
+    {
+      "componente": "M3x16_J1_inferior",
+      "corpo": "arm",
+      "grupo": "metal"
+    },
+    {
+      "componente": "M3x16_J1_superior",
+      "corpo": "arm",
+      "grupo": "metal"
+    },
+    {
+      "componente": "Porca_M3_J1_inferior",
+      "corpo": "arm",
+      "grupo": "metal"
+    },
+    {
+      "componente": "Porca_M3_J1_superior",
+      "corpo": "arm",
+      "grupo": "metal"
+    },
+    {
+      "componente": "M2x12_tampa_J2_1",
+      "corpo": "arm",
+      "grupo": "retainer"
+    },
+    {
+      "componente": "Porca_M2_tampa_J2_1",
+      "corpo": "arm",
+      "grupo": "retainer"
+    },
+    {
+      "componente": "M2x12_tampa_J2_2",
+      "corpo": "arm",
+      "grupo": "retainer"
+    },
+    {
+      "componente": "Porca_M2_tampa_J2_2",
+      "corpo": "arm",
+      "grupo": "retainer"
+    },
+    {
+      "componente": "Tampa_do_608_inferior_J2",
+      "corpo": "arm",
+      "grupo": "retainer"
+    },
+    {
+      "componente": "Anel_J2_4p2",
+      "corpo": "forearm",
+      "grupo": "hub"
+    },
+    {
+      "componente": "Braco_PETG_J1_J2_150_Sem_Aba",
+      "corpo": "arm",
+      "grupo": "arm"
+    },
+    {
+      "componente": "12_Antebraco_PETG_CF_impresso",
+      "corpo": "forearm",
+      "grupo": "fore"
+    },
+    {
+      "componente": "13_Carro",
+      "corpo": "carriage",
+      "grupo": "slider"
+    },
+    {
+      "componente": "14_Sapata_fixa",
+      "corpo": "carriage",
+      "grupo": "slider"
+    },
+    {
+      "componente": "15_Sapata_regulavel",
+      "corpo": "carriage",
+      "grupo": "slider"
+    },
+    {
+      "componente": "17_Batente",
+      "corpo": "forearm",
+      "grupo": "guide"
+    },
+    {
+      "componente": "18_Mordente_D",
+      "corpo": "carriage",
+      "grupo": "slider"
+    },
+    {
+      "componente": "19_Mordente_E",
+      "corpo": "carriage",
+      "grupo": "slider"
+    },
+    {
+      "componente": "20_Presilha_servo_1",
+      "corpo": "forearm",
+      "grupo": "guide"
+    },
+    {
+      "componente": "21_Presilha_servo_2",
+      "corpo": "forearm",
+      "grupo": "guide"
+    },
+    {
+      "componente": "25_Haste_seguidora",
+      "corpo": "carriage",
+      "grupo": "slider"
+    },
+    {
+      "componente": "Arruela_batente_1",
+      "corpo": "forearm",
+      "grupo": "guide"
+    },
+    {
+      "componente": "Arruela_batente_2",
+      "corpo": "forearm",
+      "grupo": "guide"
+    },
+    {
+      "componente": "Arruela_calco_fixa_1",
+      "corpo": "carriage",
+      "grupo": "metal"
+    },
+    {
+      "componente": "Arruela_calco_fixa_2",
+      "corpo": "carriage",
+      "grupo": "metal"
+    },
+    {
+      "componente": "Arruela_haste_1",
+      "corpo": "carriage",
+      "grupo": "metal"
+    },
+    {
+      "componente": "Arruela_haste_2",
+      "corpo": "carriage",
+      "grupo": "metal"
+    },
+    {
+      "componente": "Arruela_sapata_1_1",
+      "corpo": "carriage",
+      "grupo": "metal"
+    },
+    {
+      "componente": "Arruela_sapata_1_2",
+      "corpo": "carriage",
+      "grupo": "metal"
+    },
+    {
+      "componente": "Arruela_sapata_2_1",
+      "corpo": "carriage",
+      "grupo": "metal"
+    },
+    {
+      "componente": "Arruela_sapata_2_2",
+      "corpo": "carriage",
+      "grupo": "metal"
+    },
+    {
+      "componente": "BIC_REF",
+      "corpo": "carriage",
+      "grupo": "pen"
+    },
+    {
+      "componente": "Horn_5_furos_REF",
+      "corpo": "horn",
+      "grupo": "horn"
+    },
+    {
+      "componente": "M2x10_haste_1",
+      "corpo": "carriage",
+      "grupo": "metal"
+    },
+    {
+      "componente": "M2x10_haste_2",
+      "corpo": "carriage",
+      "grupo": "metal"
+    },
+    {
+      "componente": "M2x16_sapata_1_1",
+      "corpo": "carriage",
+      "grupo": "metal"
+    },
+    {
+      "componente": "M2x16_sapata_1_2",
+      "corpo": "carriage",
+      "grupo": "metal"
+    },
+    {
+      "componente": "M2x16_sapata_2_1",
+      "corpo": "carriage",
+      "grupo": "metal"
+    },
+    {
+      "componente": "M2x16_sapata_2_2",
+      "corpo": "carriage",
+      "grupo": "metal"
+    },
+    {
+      "componente": "M3x10_regulagem",
+      "corpo": "carriage",
+      "grupo": "metal"
+    },
+    {
+      "componente": "M3x12_SG90_195.5",
+      "corpo": "forearm",
+      "grupo": "guide"
+    },
+    {
+      "componente": "M3x12_SG90_233.5",
+      "corpo": "forearm",
+      "grupo": "guide"
+    },
+    {
+      "componente": "M3x12_aperto_D",
+      "corpo": "carriage",
+      "grupo": "metal"
+    },
+    {
+      "componente": "M3x12_aperto_E",
+      "corpo": "carriage",
+      "grupo": "metal"
+    },
+    {
+      "componente": "M3x12_batente_1",
+      "corpo": "forearm",
+      "grupo": "guide"
+    },
+    {
+      "componente": "M3x12_batente_2",
+      "corpo": "forearm",
+      "grupo": "guide"
+    },
+    {
+      "componente": "Porca_M3_D",
+      "corpo": "carriage",
+      "grupo": "metal"
+    },
+    {
+      "componente": "Porca_M3_E",
+      "corpo": "carriage",
+      "grupo": "metal"
+    },
+    {
+      "componente": "Porca_SG90_195.5",
+      "corpo": "forearm",
+      "grupo": "guide"
+    },
+    {
+      "componente": "Porca_SG90_233.5",
+      "corpo": "forearm",
+      "grupo": "guide"
+    },
+    {
+      "componente": "Porca_batente_1",
+      "corpo": "forearm",
+      "grupo": "guide"
+    },
+    {
+      "componente": "Porca_batente_2",
+      "corpo": "forearm",
+      "grupo": "guide"
+    },
+    {
+      "componente": "Porca_haste_1",
+      "corpo": "carriage",
+      "grupo": "metal"
+    },
+    {
+      "componente": "Porca_haste_2",
+      "corpo": "carriage",
+      "grupo": "metal"
+    },
+    {
+      "componente": "Porca_regulagem",
+      "corpo": "carriage",
+      "grupo": "metal"
+    },
+    {
+      "componente": "Porca_sapata_1_1",
+      "corpo": "carriage",
+      "grupo": "metal"
+    },
+    {
+      "componente": "Porca_sapata_1_2",
+      "corpo": "carriage",
+      "grupo": "metal"
+    },
+    {
+      "componente": "Porca_sapata_2_1",
+      "corpo": "carriage",
+      "grupo": "metal"
+    },
+    {
+      "componente": "Porca_sapata_2_2",
+      "corpo": "carriage",
+      "grupo": "metal"
+    },
+    {
+      "componente": "R4_Horn15_Alavanca",
+      "corpo": "horn",
+      "grupo": "lever"
+    },
+    {
+      "componente": "SG90",
+      "corpo": "forearm",
+      "grupo": "servo"
+    }
+  ]
+}

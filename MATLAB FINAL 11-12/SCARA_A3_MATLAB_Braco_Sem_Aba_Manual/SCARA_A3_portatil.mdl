@@ -1,0 +1,66 @@
+Model {
+  Name "SCARA_A3_portatil"
+  Version 7.8
+  SavedCharacterEncoding "UTF-8"
+  StartTime "0.0"
+  StopTime "35.88"
+  Solver "FixedStepDiscrete"
+  FixedStep "0.01"
+  StartFcn "scara_session('start');"
+  StopFcn "scara_session('stop');"
+  System {
+    Name "SCARA_A3_portatil"
+    Location [120, 120, 960, 420]
+    Open on
+    Block {
+      BlockType S-Function
+      Name "Alvo na folha"
+      Ports [0, 1]
+      Position [30, 70, 165, 130]
+      FunctionName "scara_legacy"
+      Parameters "'reference'"
+    }
+    Block {
+      BlockType S-Function
+      Name "Cinematica inversa"
+      Ports [1, 1]
+      Position [220, 70, 355, 130]
+      FunctionName "scara_legacy"
+      Parameters "'ik'"
+    }
+    Block {
+      BlockType S-Function
+      Name "Juntas e levante"
+      Ports [1, 1]
+      Position [410, 70, 545, 130]
+      FunctionName "scara_legacy"
+      Parameters "'plant'"
+    }
+    Block {
+      BlockType S-Function
+      Name "Montagem 3D e ROS 2"
+      Ports [1, 0]
+      Position [600, 70, 735, 130]
+      FunctionName "scara_legacy"
+      Parameters "'observer'"
+    }
+    Line {
+      SrcBlock "Alvo na folha"
+      SrcPort 1
+      DstBlock "Cinematica inversa"
+      DstPort 1
+    }
+    Line {
+      SrcBlock "Cinematica inversa"
+      SrcPort 1
+      DstBlock "Juntas e levante"
+      DstPort 1
+    }
+    Line {
+      SrcBlock "Juntas e levante"
+      SrcPort 1
+      DstBlock "Montagem 3D e ROS 2"
+      DstPort 1
+    }
+  }
+}
